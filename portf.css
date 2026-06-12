@@ -19,7 +19,8 @@ body{
 
 
 .logo img{
-    width: 100px;
+    width: 75px;
+    height: 50px;
 }
 
 
@@ -31,8 +32,9 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-
+    background-color: white;
     padding: 20px 50px;
+    
 
    
   
@@ -219,7 +221,7 @@ button:hover{
     color: green;
 }
 
-.ada{
+/* .ada{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -242,7 +244,7 @@ button:hover{
     font-size: 20px;
 
     border-radius: 30px;
-}
+} */
 
 .b2{
     width: 100%;
@@ -278,10 +280,40 @@ button:hover{
     width: 120px;
 }
 
+.ada{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
 
+    gap: 50px;
+
+    flex-wrap: wrap;
+
+    padding: 100px 30px;
+}
+
+.b1{
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+
+    padding: 60px;
+
+    background-color: whitesmoke;
+
+    color: green;
+
+    font-size: 20px;
+
+    border-radius: 30px;
+}
 
 .c1{
-    width: 550px;
+    flex: 1;
+
+    min-width: 300px;
+
+    max-width: 550px;
 
     text-align: center;
 
@@ -295,6 +327,26 @@ button:hover{
 
     padding: 70px 30px;
 }
+
+/* .c1{
+    width: 100%;
+    max-width: 550px;
+
+    text-align: center;
+
+    background-color: whitesmoke;
+
+    color: green;
+
+    font-size: 35px;
+
+    border-radius: 30px;
+
+    padding: 70px 30px;
+
+    margin: auto;
+} */
+
 
 
 
@@ -406,7 +458,7 @@ button:hover{
     }
 
 
-    .ada{
+    /* .ada{
         flex-direction: column;
         align-items: center;
     }
@@ -418,12 +470,42 @@ button:hover{
         padding: 50px;
     }
 
+    
+
     .c1{
-        width: 90%;
+        width: 100%;
+        max-width: 550px;
+
         height: auto;
-        margin-top: 0;
-        padding: 50px;
-    }
+
+        margin: 0 auto;
+
+        padding: 50px 20px;
+
+        font-size: 28px;
+
+        text-align: center;
+     */
+
+/* } */
+.ada{
+    flex-direction: column;
+
+    align-items: center;
+
+    padding: 50px 20px;
+}
+
+.b1,
+.c1{
+    width: 100%;
+
+    max-width: 700px;
+
+    margin: 0;
+
+    padding: 40px 20px;
+}
 
     .b2,
     .b3{
@@ -519,23 +601,41 @@ button:hover{
     }
 
 
-    .b1{
+    /* .b1{
         padding: 30px 20px;
-    }
+    } */
 
     .b4{
         font-size: 28px;
     }
 
-    .c1{
-        font-size: 25px;
+    
+    /* .c1{
+        width: 100%;
+
         padding: 30px 20px;
+
+        font-size: 22px;
+
+        margin: 0 auto;
     }
+
 
     .c2{
         font-size: 18px;
-    }
+    } */
+.b1,
+.c1{
+    width: 100%;
 
+    padding: 25px;
+
+    font-size: 22px;
+}
+
+.c2{
+    font-size: 18px;
+}
 
     .footer{
         font-size: 14px;
